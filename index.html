@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ko" style="--accent: #2365dd;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=0fa309b4-fb61-426c-b561-4ca24550ca2d
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#132947">
+<meta name="description" content="AI와 함께 만드는 초맞추기 게임 · 10단계 바이브코딩 온라인 활동지">
+<meta name="referrer" content="no-referrer">
+<title>AI와 함께 만드는 초맞추기 게임 | 바이브코딩 활동지</title>
+<style>
+:root{--navy:#132947;--blue:#2365dd;--blue-soft:#edf3ff;--ink:#1b2e47;--muted:#596b81;--line:#dce4ee;--bg:#f3f6fa;--mint:#b9efce;--accent:#2365dd;--radius:18px}
+*{box-sizing:border-box}html{scroll-padding-top:168px}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}button,input,textarea,select{font:inherit}button,a,input,textarea,select{-webkit-tap-highlight-color:transparent}button,a{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:default;opacity:.5}button,a,input,textarea,select{outline-offset:4px}:focus-visible{outline:3px solid #e49a19}button{min-height:44px}a{color:var(--blue)}button{border:0}h1,h2,h3,p{margin:0}h2{font-size:28px;line-height:1.35;letter-spacing:-.8px}h3{font-size:19px;letter-spacing:-.3px}small,.small{font-size:14px}.muted{color:var(--muted)}.hidden,[hidden]{display:none!important}.shell{width:min(1200px,calc(100% - 48px));margin:auto}.skip{position:fixed;left:12px;top:-80px;z-index:50;background:white;padding:12px}.skip:focus{top:10px}.top{position:sticky;top:0;z-index:10;background:white;box-shadow:0 2px 12px #142d4b08}.brandbar{background:var(--navy);color:white}.brandrow{display:flex;align-items:center;gap:14px;min-height:78px}.brandmark{width:45px;height:45px;background:#b9efce;border-radius:13px;display:grid;place-items:center;flex-shrink:0}.brandmark svg{width:31px;height:31px}.brandtext{min-width:0;flex:1}.eyebrow{font-size:11px;font-weight:800;letter-spacing:2px;color:#b9efce;margin-bottom:2px}.brandtext h1{font-size:23px;letter-spacing:-.6px;line-height:1.4}.brandright{display:flex;align-items:center;gap:14px}.save{font-size:13px;color:#c9d9ec;white-space:nowrap}.save::before{content:"";display:inline-block;width:6px;height:6px;background:#b9efce;border-radius:50%;margin-right:7px}.save.failed{color:#ffd58c}.save.failed::before{background:#ffd58c}.class-tag{color:#dbe8fa;border:1px solid #ffffff38;border-radius:20px;padding:4px 12px;font-size:13px}.top-move{display:flex;gap:5px}.top-move button{width:44px;border-radius:10px;background:#ffffff14;color:white;font-size:21px}.teacher-trigger{background:#ffffff14;color:white;border-radius:10px;padding:0 12px;font-size:14px}.steps{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:2px;padding:9px 0}.step-tab{background:none;color:#66768b;border-radius:10px;display:flex;align-items:center;justify-content:center;gap:7px;min-height:46px;padding:6px 2px;font-size:14px;white-space:nowrap}.step-num{width:24px;height:24px;display:grid;place-items:center;border:1px solid #cfd9e5;border-radius:8px;font-size:12px;font-weight:800;flex-shrink:0}.step-tab.visited .step-num{background:#f0f4fa;border-color:#d6e0ef;color:#52709c}.step-tab[aria-current="step"]{background:var(--navy);color:white;font-weight:700}.step-tab[aria-current="step"] .step-num{background:#b9efce;color:#153d30;border-color:#b9efce}.journey-track{height:3px;background:#e8edf5}.journey-fill{height:100%;background:var(--blue);transition:width .2s}.rotate{display:none;background:#fff4d7;padding:10px 20px;color:#6c501d;font-size:14px;text-align:center}.storage-warning{padding:9px 18px;background:#fff0d3;color:#684915;font-size:14px}main{padding-top:25px;padding-bottom:10px}.page-head{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:20px}.step-kicker{font-size:12px;letter-spacing:1.4px;font-weight:800;color:var(--accent);margin-bottom:6px}.page-desc{color:var(--muted);font-size:16px;margin-top:7px}.head-meta{display:flex;align-items:center;gap:12px;flex-shrink:0}.time{background:white;border:1px solid var(--line);border-radius:30px;padding:6px 13px;font-size:13px;color:var(--muted)}.position{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}.position strong{font-size:21px;color:var(--ink)}.layout{display:grid;grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr);gap:20px;align-items:start}.layout.equal{grid-template-columns:repeat(2,minmax(0,1fr))}.stack{display:grid;gap:16px;min-width:0}.card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:23px;min-width:0;box-shadow:0 3px 6px #17355702}.card-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}.card-label{font-size:11px;letter-spacing:1.3px;font-weight:800;color:var(--muted);margin-bottom:8px}.card p+p{margin-top:12px}.intro-card{background:var(--navy);color:white;position:relative;overflow:hidden;min-height:194px;display:flex;align-items:center;padding:25px}.intro-copy{position:relative;z-index:1;width:70%}.intro-copy h3{font-size:26px;line-height:1.4;letter-spacing:-.8px;margin:6px 0 10px}.intro-copy p{font-size:15px;color:#cedbed}.intro-copy .card-label{color:#b9efce}.clock-art{position:absolute;right:20px;bottom:29px;width:118px;height:112px;fill:#b9efce;shape-rendering:crispEdges}.ground{position:absolute;bottom:23px;left:25px;right:22px;height:1px;background:#ffffff33}.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.skill{border:1px solid var(--line);border-radius:12px;padding:13px;background:#fbfcff;display:flex;gap:10px;align-items:flex-start}.skill .emoji{font-size:22px}.skill strong{display:block;font-size:16px}.skill span:last-child{font-size:13px;color:var(--muted)}.note{border-radius:12px;padding:13px 16px;font-size:15px;background:var(--blue-soft);color:#345a94;line-height:1.6}.note.green{background:#edf8f1;color:#30664a}.note.amber{background:#fff5df;color:#75541d}.note strong{font-weight:750}.student-bar{display:flex;align-items:center;gap:14px;padding:15px 20px;margin-bottom:18px}.student-label{flex-shrink:0;font-size:14px;font-weight:750}.student-fields{display:flex;gap:12px;flex:1;min-width:0}.student-fields label{display:flex;gap:8px;align-items:center;font-size:14px;min-width:0}.student-fields input{width:135px;min-height:44px;padding:8px 12px}.local-note{font-size:13px;color:var(--muted);max-width:170px}.question{font-size:18px;font-weight:750;margin-bottom:14px}.choices{display:grid;gap:9px}.choice{display:flex;align-items:center;gap:11px;border:1px solid var(--line);background:#fff;border-radius:12px;padding:11px 14px;min-height:52px;cursor:pointer;font-size:16px}.choice:has(input:checked){background:var(--blue-soft);border-color:#4779d6;box-shadow:inset 0 0 0 1px #4779d6}.choice input{appearance:none;flex-shrink:0;width:22px;height:22px;min-height:0;padding:0;margin:0;border:2px solid #bcc9d9;border-radius:50%;display:grid;place-items:center;background:white}.choice input:checked{border-color:var(--blue)}.choice input:checked::after{content:"";width:10px;height:10px;background:var(--blue);border-radius:50%}.choice input[type=checkbox]{border-radius:6px}.choice input[type=checkbox]:checked{background:var(--blue)}.choice input[type=checkbox]:checked::after{content:"✓";background:none;width:auto;height:auto;line-height:1;color:white;font-size:16px}.field{display:block;margin-bottom:14px}.field:last-child{margin-bottom:0}.field>span{display:block;font-size:15px;font-weight:700;margin-bottom:7px}.field small{display:block;color:var(--muted);font-weight:400;margin-top:4px}input,textarea,select{border:1px solid #c8d4e2;border-radius:10px;background:#fff;color:var(--ink);padding:11px 13px;width:100%;min-width:0;min-height:46px}textarea{resize:vertical;min-height:82px;line-height:1.6}input::placeholder,textarea::placeholder{color:#7b899b;font-size:15px}input:focus,textarea:focus{border-color:var(--blue)}.field-index{display:inline-grid;place-items:center;background:var(--blue-soft);color:var(--blue);border-radius:6px;font:800 11px/1 system-ui;width:22px;height:22px;margin-right:7px}.observe-fields{display:grid;gap:11px}.observe-fields .field{margin:0}.observe-fields input{min-height:44px;padding:9px 12px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink);padding:10px 18px;min-height:46px;font-size:16px;font-weight:700;text-decoration:none;line-height:1.4}.btn.primary{background:var(--blue);border-color:var(--blue);color:white}.btn.navy{background:var(--navy);border-color:var(--navy);color:white}.btn.soft{background:var(--blue-soft);border-color:transparent;color:var(--blue)}.btn.ghost{background:none;border-color:transparent;font-weight:500;color:var(--muted)}.btn.danger{background:#b63e42;border-color:#b63e42;color:white}.btn:hover:not(:disabled){filter:brightness(.97)}.button-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.full{width:100%}.number-list{list-style:none;padding:0;margin:0;display:grid;gap:13px;counter-reset:item}.number-list li{counter-increment:item;display:flex;gap:11px;align-items:flex-start;font-size:16px}.number-list li::before{content:counter(item,decimal-leading-zero);font-size:11px;line-height:27px;color:#3e69a6;background:#edf3fc;border-radius:8px;min-width:28px;height:28px;text-align:center;font-weight:800}.url-box{border:1px dashed #c5d2e2;border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;margin:17px 0;background:#f6f8fc}.url-box code{font:700 18px/1.5 ui-monospace,Consolas,monospace;color:var(--navy)}.url-box .btn{font-size:14px;padding:9px 13px}.structure{display:grid;gap:0;margin:0}.structure div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;border-bottom:1px solid #edf0f5;padding:13px 0}.structure div:first-child{padding-top:0}.structure div:last-child{border:0}.structure dt{color:var(--muted);font-size:14px}.structure dd{margin:0;font-weight:650;font-size:16px}.prompt-card{border-top:3px solid var(--accent)}.prompt-top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:13px}.pill{display:inline-block;padding:4px 9px;border-radius:6px;background:#eef4fd;color:#3b66a1;font-size:11px;letter-spacing:.4px;font-weight:750}.prompt-text{width:100%;min-height:252px;max-height:none;margin:0;padding:17px;border:1px solid #dfe7f0;background:#f5f8fc;border-radius:12px;font:15px/1.75 system-ui,"Malgun Gothic",sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;user-select:text}.prompt-card.compact .prompt-text{min-height:150px}.prompt-bottom{margin-top:13px;display:flex;align-items:center;justify-content:space-between;gap:10px}.prompt-bottom .small{color:var(--muted)}.missing{margin-bottom:12px;font-size:14px}.count{font-size:14px;font-weight:750;color:var(--blue);background:var(--blue-soft);padding:4px 10px;border-radius:20px;white-space:nowrap}.check-list{display:grid;gap:8px}.check-list .choice{padding:10px 13px;min-height:48px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{cursor:pointer;position:relative;display:flex;align-items:center;justify-content:center;min-height:44px;padding:7px 14px;border:1px solid var(--line);border-radius:9px;font-size:15px;gap:7px}.chip input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;margin:0;padding:0}.chip:has(input:checked){color:#2059b7;background:var(--blue-soft);border-color:#4779d6;box-shadow:inset 0 0 0 1px #4779d6}.chip:has(input:focus-visible){outline:3px solid #e49a19;outline-offset:3px}.example{margin:14px 0;padding:15px;border-radius:12px;background:#f7f9fc;font-size:15px;color:var(--muted)}.example strong{color:var(--ink)}.idea-group{display:grid;grid-template-columns:66px minmax(0,1fr);gap:12px;align-items:start;padding:13px 0;border-bottom:1px solid #edf0f5;font-size:15px}.idea-group:last-of-type{border-bottom:0}.idea-group strong{color:#3f5f86}.step-bottom{margin-top:18px}.footer-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:21px 0 24px}.footer-left{display:flex;gap:10px;align-items:center}.footer-hint{font-size:13px;color:var(--muted)}.footer-next{min-width:160px}.utility{border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:15px;color:var(--muted);font-size:12px;padding:7px 0 16px}.utility button{font-size:12px;padding:8px 0;min-height:44px;color:var(--muted);background:none;text-decoration:underline;text-underline-offset:3px}.completion{border:1px solid #c8e6d4;background:#f1fbf5;padding:19px;border-radius:14px}.completion h3{color:#286b48;margin-bottom:8px}.closing-message{border-left:3px solid #a4dabb;padding-left:16px;font-size:17px;line-height:1.8}.next-class{background:var(--navy);color:white}.next-class .card-label{color:#b9efce}.next-class p{color:#d3dfed;font-size:15px;margin-top:10px}.end-banner{display:flex;justify-content:space-between;align-items:center;gap:14px;background:#e8f4ed;color:#316047;padding:18px 22px;border-radius:14px;margin-top:18px}.toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);z-index:40;background:var(--navy);color:white;padding:13px 22px;border-radius:12px;box-shadow:0 6px 30px #13294730;font-size:15px;width:max-content;max-width:calc(100% - 32px)}dialog{border:1px solid var(--line);border-radius:20px;padding:0;color:var(--ink);width:min(610px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:auto;background:white;box-shadow:0 20px 100px #102c4e40}dialog::backdrop{background:#0b213b85}dialog .dialog-body{padding:25px}dialog h2{font-size:23px;margin-bottom:10px}dialog p{font-size:15px;color:var(--muted);margin-bottom:16px}.dialog-actions{display:flex;justify-content:flex-end;gap:9px;flex-wrap:wrap;margin-top:20px}.dialog-fields{margin-top:18px}.settings-info{font-size:14px!important}.manual-text{min-height:220px;font-size:15px}.settings-url{margin-top:18px}.settings-url textarea{font-size:13px;min-height:85px}.required-marker{color:#b0492e}.footer-next svg{width:16px;height:16px}.inline-code{font:15px ui-monospace,Consolas,monospace;background:#edf2f8;padding:2px 6px;border-radius:4px}
+@media(min-width:1100px) and (max-height:810px){.brandrow{min-height:70px}.steps{padding:7px 0}main{padding-top:20px}.page-head{margin-bottom:17px}.card{padding:20px}.student-bar{padding:12px 18px;margin-bottom:16px}.intro-card{min-height:184px}.footer-nav{padding:16px 0}.skill{padding:11px}.intro-copy h3{font-size:25px}}
+@media(max-width:1050px){.shell{width:calc(100% - 32px)}.brandtext h1{font-size:21px}.brandright{gap:9px}.save{font-size:12px}.step-tab{font-size:12px;gap:4px}.step-num{width:21px;height:23px;font-size:11px}.card{padding:20px}.layout{gap:16px}.student-bar{flex-wrap:wrap}.local-note{max-width:none}.head-meta{gap:8px}.time{font-size:12px}.intro-copy{width:73%}.clock-art{width:90px;right:12px}}
+@media(max-width:760px){body{font-size:16px}.shell{width:calc(100% - 28px)}.top{position:static}.brandrow{min-height:76px;gap:10px}.brandtext h1{font-size:18px;letter-spacing:-.5px}.eyebrow{font-size:9px}.brandmark{width:38px;height:38px;border-radius:11px}.brandright{gap:5px;flex-wrap:wrap;justify-content:flex-end;max-width:110px}.brandright .class-tag,.top-move{display:none}.save{font-size:11px}.steps{grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}.step-tab{font-size:12px;min-height:44px;padding:5px}.step-num{width:22px}.layout,.layout.equal{grid-template-columns:1fr}.page-head{align-items:flex-start}.head-meta{flex-direction:column;align-items:flex-end;gap:5px}.time{padding:3px 8px}h2{font-size:24px}.page-desc{font-size:15px}.card{padding:19px}.student-fields{flex-wrap:wrap;gap:8px}.student-fields label{flex:1}.student-fields input{width:100%}.student-label{width:100%}.local-note{width:100%;font-size:12px}.footer-hint{display:none}.footer-next{min-width:132px}.utility{align-items:flex-start}.utility>span{max-width:70%}.prompt-text{min-height:190px;font-size:15px}.prompt-bottom{flex-wrap:wrap}.brandtext{flex:1}.intro-copy{width:75%}.intro-copy h3{font-size:24px}.skills{gap:8px}.skill{padding:10px}.skill .emoji{font-size:20px}.skill strong{font-size:15px}.skill span:last-child{font-size:12px}.end-banner{align-items:flex-start;flex-direction:column}.footer-left .btn{padding:10px 12px}.footer-next{padding:10px 13px}}
+.prompt-top .btn{flex-shrink:0;font-size:14px;padding:10px 13px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:900px){.steps{grid-template-columns:repeat(5,minmax(0,1fr))}.layout,.layout.equal{grid-template-columns:1fr}}
+@media(orientation:portrait){.rotate{display:block}.layout,.layout.equal{grid-template-columns:1fr}.top{position:static}}
+@media(max-height:540px){.top{position:static}html{scroll-padding-top:14px}dialog{max-height:calc(100dvh - 16px)}.page-head{margin-bottom:15px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.top,.footer-nav,.utility,.rotate,.btn,.student-bar,.toast{display:none}body{background:white}.shell{width:100%}.card{break-inside:avoid;box-shadow:none}.layout{display:block}.stack,.card{margin-bottom:15px}}
+.reset-trigger{background:#fff1ec;color:#8e3025;border:1px solid #ffd0c0;border-radius:10px;padding:0 12px;font-size:14px;font-weight:700;white-space:nowrap}.reset-trigger:hover{background:#ffe3d8}
+
+.demo-board{padding:22px 16px;margin:18px 0;background:#f5f8fc;border:1px solid var(--line);border-radius:14px;text-align:center}.demo-board output{display:block;font:750 50px/1.5 ui-monospace,Consolas,monospace;color:var(--navy);margin:10px 0}.demo-board .button-row{justify-content:center}.prompt-text{resize:vertical;display:block}.prompt-bottom .btn{min-width:120px;flex-shrink:0}.student-fields label{white-space:nowrap}.clock-art{shape-rendering:auto!important}.utility>.button-row{justify-content:flex-end}.utility button{white-space:nowrap}.card .field:last-child{margin-bottom:0}
+@media(max-width:1000px){.brandrow{flex-wrap:wrap;padding-top:12px;padding-bottom:12px}.brandright{margin-left:auto}.brandtext h1{font-size:20px}.student-fields input{width:110px}}
+@media print{#main .card{break-inside:auto}.prompt-text{max-height:none}.demo-board{display:none}.printing-all .student-bar{display:flex}.print-step{break-before:page}.print-step:first-child{break-before:auto}.printing-all input,.printing-all textarea{border-color:#999}.printing-all .prompt-bottom{display:none}}
+
+/* 11개 단계 메뉴를 한 줄로 정렬합니다. */
+.steps{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:2px}
+.steps .step-tab{flex:1 0 auto;min-width:max-content;gap:3px;padding:6px 3px;font-size:clamp(11px,1.05vw,14px)}
+.steps .step-num{width:20px;height:24px;font-size:11px}
+
+/* Reference worksheet palette remains the default on every step. */
+.prompt-edit-label{display:block;margin-bottom:9px;color:var(--blue);font-size:14px;font-weight:700;cursor:text}
+.prompt-text{cursor:text;caret-color:var(--blue)}
+.prompt-text:hover{border-color:#8da9d2}
+.prompt-text:focus{background:#fff;border-color:var(--blue);outline:3px solid #2365dd20;outline-offset:2px}
+.prompt-card:focus-within{border-top-color:var(--blue)}
+@media print{.prompt-edit-label{display:none}}
+/* Career Board Lab reference: lavender canvas, purple gradient, white cards. */
+:root{--navy:#382267;--blue:#6044d7;--blue-soft:#eee9ff;--ink:#172033;--muted:#617087;--line:#e3ddef;--bg:#f5f4fa;--mint:#cfbfff;--accent:#6044d7!important;color-scheme:light}
+html,body{background:#f5f4fa}
+.brandbar{background:linear-gradient(135deg,#241950,#51339b)}
+.top,.card{background:#fff}
+.card{border-color:#e7e4ed;border-radius:22px;box-shadow:0 14px 38px #25294912}
+.intro-card,.next-class{background:linear-gradient(135deg,#241950,#51339b);color:#fff}
+.brandmark{background:#eee9ff}.brandmark svg{stroke:#5534c4!important}
+.brandtext .eyebrow,.intro-copy .card-label,.next-class .card-label{color:#cfbfff}
+.save{color:#eeeaff}.save::before{background:#cfbfff}
+.step-tab[aria-current="step"]{background:#6044d7}
+.step-tab[aria-current="step"] .step-num{background:#eee9ff;border-color:#eee9ff;color:#5534c4}
+.step-tab.visited .step-num,.skill,.example,.demo-board,.prompt-text{background:#faf8ff}
+.note,.note.green,.end-banner{background:#eee9ff;color:#4d3b83}
+.pill,.field-index,.count,.chip:has(input:checked),.choice:has(input:checked){background:#eee9ff;color:#5534c4}
+.chip:has(input:checked),.choice:has(input:checked){border-color:#8b70e6;box-shadow:inset 0 0 0 1px #8b70e6}
+.btn.primary,.btn.navy{background:#6044d7;border-color:#6044d7;color:#fff}
+.journey-fill{background:linear-gradient(90deg,#6044d7,#ee4f88)}
+.btn.soft{background:#ede8ff;color:#4828b4}
+.reset-trigger{background:#eee9ff;border-color:#d4c8f8;color:#5534c4}
+.reset-trigger:hover{background:#e4dbff}
+.prompt-text:focus{border-color:#a993ec;outline-color:#a88fff40}
+.clock-art{filter:none}.clock-art [fill="#b9efce"]{fill:#cfbfff}.clock-art [stroke="#b9efce"]{stroke:#cfbfff}
+:focus-visible{outline-color:#a88fff}
+@media print{html,body{background:#fff}}
+</style>
+</head>
+<body>
+<a href="#main" class="skip">활동 내용으로 건너뛰기</a>
+<header class="top">
+  <div class="brandbar"><div class="shell brandrow">
+    <div class="brandmark" aria-hidden="true"><svg viewBox="0 0 24 24" style="fill:none;stroke:#132947;stroke-width:2"><path d="M9 2h6m-3 0v3m6 2 2-2"/><circle cx="12" cy="14" r="8"/><path d="M12 9v5l3 2"/></svg></div>
+    <div class="brandtext"><div class="eyebrow">VIBE CODING LAB <span aria-hidden="true">/</span> LESSON 01</div><h1 id="lesson-title">AI와 함께 만드는 초맞추기 게임</h1></div>
+    <div class="brandright"><span id="class-tag" class="class-tag" hidden=""></span><span id="save-status" class="save" role="status">기기에 자동 저장됨</span><button id="reset-top" class="reset-trigger" type="button" aria-haspopup="dialog" aria-controls="reset-dialog">↺ 작성 내용 초기화</button><button id="teacher-trigger" class="teacher-trigger" hidden="">교사 설정</button><div class="top-move"><button data-action="prev" aria-label="이전 단계" disabled="">←</button><button data-action="next" aria-label="다음 단계">→</button></div></div>
+  </div></div>
+  <nav class="shell steps" aria-label="학습 단계" id="step-nav"></nav>
+  <div id="journey" class="journey-track" role="progressbar" aria-label="현재 학습 위치" aria-valuemin="1" aria-valuemax="11" aria-valuenow="1" aria-valuetext="STEP 1/11, 시작하기"><div id="journey-fill" class="journey-fill" style="width: 9.09%;"></div></div>
+</header>
+
+<div id="storage-warning" class="storage-warning" hidden="">이 브라우저에서 저장할 수 없어요. 현재 활동은 계속할 수 있지만, 새로고침 전에 내용을 따로 복사해 두세요.</div>
+<main id="main" class="shell" tabindex="-1"></main>
+<footer class="shell"><div id="footer-nav" class="footer-nav"></div></footer>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden=""></div>
+
+<dialog id="copy-dialog" aria-labelledby="copy-title"><div class="dialog-body"><h2 id="copy-title">직접 선택해서 복사해 주세요</h2><p>브라우저에서 자동 복사를 허용하지 않았어요. 아래 ‘전체 선택’을 누른 뒤 Ctrl+C로 복사하세요.</p><textarea id="manual-copy" class="manual-text" aria-label="직접 복사할 내용" readonly=""></textarea><div class="dialog-actions"><button class="btn soft" id="manual-select">전체 선택</button><button class="btn primary" data-close="copy-dialog">닫기</button></div></div></dialog>
+<dialog id="reset-dialog" aria-labelledby="reset-title"><div class="dialog-body"><h2 id="reset-title">활동 내용을 초기화할까요?</h2><p>학번, 이름과 모든 활동 내용이 지워집니다. 교사 설정은 유지됩니다. 이 작업은 되돌릴 수 없어요.</p><div class="dialog-actions"><button class="btn" data-close="reset-dialog" autofocus="">취소</button><button class="btn danger" id="reset-confirm">내 활동 초기화</button></div></div></dialog>
+<dialog id="teacher-dialog" aria-labelledby="teacher-title"><div class="dialog-body"><h2 id="teacher-title">교사용 수업 설정</h2><p class="settings-info">이 설정은 현재 브라우저에 저장됩니다. 학생 기기에는 자동 적용되지 않습니다. 저장 후 설정이 담긴 배포 URL을 복사하거나, HTML의 <code>DEFAULT_SETTINGS</code>를 수정해 배포하세요.</p><form id="settings-form"><div class="dialog-fields">
+  <label class="field"><span>수업 제목</span><input id="setting-title" maxlength="100" required=""></label>
+  <label class="field"><span>반 이름</span><input id="setting-class" placeholder="예: 1학년 3반" maxlength="60"></label>
+  <label class="field"><span>패들렛 제출 주소 <small>비워 두면 선생님 안내 문구를 표시합니다.</small></span><input id="setting-padlet" type="url" placeholder="https://padlet.com/..." inputmode="url"></label>
+  <label class="field"><span>Gemini 주소</span><input id="setting-gemini" type="url" required="" inputmode="url"></label>
+  <div id="settings-error" class="note amber" role="alert" hidden=""></div>
+  </div><div class="dialog-actions"><button class="btn ghost" type="button" id="settings-default">기본값 불러오기</button><button class="btn" type="button" data-close="teacher-dialog">닫기</button><button class="btn primary" type="submit">설정 저장</button></div></form>
+  <div class="settings-url"><label class="field"><span>학생에게 전달할 설정 URL</span><textarea id="share-url" readonly="" aria-label="학생용 설정 URL"></textarea></label><p class="small">웹서버에 배포한 주소에서 복사해 주세요. URL에는 수업 설정만 담기며, 학생의 학번·이름·답변은 포함되지 않습니다.</p><button class="btn soft full" id="share-copy">설정 URL 복사</button></div>
+</div></dialog>
+<script>
+'use strict';
+const DEFAULT_SETTINGS={title:'AI와 함께 만드는 초맞추기 게임',className:'',padlet:'',gemini:'https://gemini.google.com/'};
+const GEMINI_GUIDE=['Gemini를 열고 사용 가능한 학교 Google 계정으로 로그인해요.','도구 메뉴에서 Canvas를 선택해요.','오른쪽 제작 프롬프트를 복사해요.','Gemini 입력창에 붙여넣고 보내요.','완성된 게임을 실행하고 버튼과 점수를 확인해요.'];
+const STEPS=[
+ ['시작하기','🤖','AI와 함께, 시간에 도전해 볼까?','생각하고, 설명하고, 확인하며 나만의 게임을 만들어요.',5,'#2365dd'],
+ ['규칙 탐험','⏱️','초맞추기 게임의 규칙을 찾아라!','5초 체험을 해 보고 게임에 필요한 규칙을 생각해요.',7,'#2365dd'],
+ ['게임 설계','✏️','나만의 초맞추기 게임을 설계하자!','게임 이름과 플레이어 이름을 정해요.',7,'#2365dd'],
+ ['첫 제작','💻','Gemini Canvas에서 게임 만들기','꼭 필요한 기능으로 혼자 하는 기본 게임을 만들어요.',12,'#2365dd'],
+ ['테스트','🔍','AI가 만든 게임이 제대로 작동할까?','버튼, 시간, 기록, 점수를 직접 확인하고 고쳐요.',8,'#2365dd'],
+ ['스타일 수정','🎨','게임을 내 스타일로 바꿔보자!','테마·배경색·효과음·버튼 모양을 골라요.',10,'#8853c7'],
+ ['기능 추가','🧩','게임에 새로운 기능을 더해 보자!','효과음·블라인드 타이머·배속 조절을 골라요.',8,'#2365dd'],
+ ['재미 추가','⭐','게임에 새로운 재미를 더해 보자!','최고 점수 저장·목표 시간 무작위·축하 효과를 골라요.',7,'#a06b17'],
+ ['아이디어 추천','💡','Gemini에게 다음 아이디어를 물어보자!','추천받은 아이디어를 골라 한 번 더 발전시켜요.',12,'#2b7d65'],
+ ['체험·제출','👀','나의 게임을 소개하고 공유하자!','친구 게임의 재미를 발견하고 완성한 작품을 제출해요.',7,'#2365dd'],
+ ['돌아보기','🧠','코드는 AI가 만들었다면, 나는 무엇을 했을까?','오늘의 경험에서 나의 흥미와 강점을 찾아봐요.',6,'#2b7d65'],
+];
+const THINK=['AI에게 모든 것을 맡기면 된다.','사람이 목표를 정하고 결과를 판단해야 한다.','AI를 사용하지 않고 직접 만들어야 한다.','아직 잘 모르겠다.'];
+const OBS=[['goal','무엇에 도전하는 게임일까?','예: 목표한 시간에 가깝게 멈추기'],['start','시작 버튼을 누르면 어떻게 될까?','예: 스톱워치가 작동한다'],['stop','정지하면 무엇을 보여 주면 좋을까?','예: 실제 기록과 목표 시간의 차이'],['score','점수는 어떻게 정하면 좋을까?','예: 목표 시간에 가까울수록 높게'],['restart','다시 도전하려면 무엇이 필요할까?','예: 다시하기 버튼']];
+const TESTS=['목표 시간을 5초·10초·15초 중에서 고를 수 있나요?','시작을 누르면 스톱워치가 작동하나요?','정지를 누르면 기록과 목표 시간의 차이가 보이나요?','목표 시간에 가까울수록 점수가 높나요?','다시하기를 누르면 새로 도전할 수 있나요?'];
+const STYLE_TARGETS=['테마','배경색','효과음','버튼 모양'];
+const THEMES=['우주와 별이 가득한 네온 스타일','알록달록한 아케이드 게임 스타일','시원한 바다와 파도 스타일','귀여운 동물과 파스텔 스타일','내가 직접 정한 스타일'];
+const BACKGROUNDS=['짙은 남색','검정색','연한 하늘색','연보라색','내가 정한 색'];
+const FEATURES=['효과음 추가','블라인드 타이머 모드','타이머 배속 조절'];
+const FEATURE_REQUESTS=[
+ '게임 시작·정지·결과에 맞는 효과음을 넣어줘. 외부 음원 파일 없이 브라우저에서 간단한 소리를 만들어줘.',
+ '블라인드 타이머 모드를 추가해줘. 게임 시작 전에 3초후 숨김과 처음부터숨김을 선택하게 해줘. ‘3초 후 숨김’은 시작 후 3초 동안 경과 시간을 보여준 뒤 정지할 때까지 숨기고, ‘처음부터 숨김’은 시작하는 순간부터 정지할 때까지 경과 시간을 숨겨줘. 목표 시간은 항상 보여주고, 정지 후 실제 기록·목표와의 차이·점수를 보여줘.',
+ '게임 시작 전에 느림(0.5배)·보통(1배)·빠름(2배) 중 배속을 선택하게 해줘. 기본은 보통이고 시간 표시·목표와의 차이·점수 계산에 같은 배속을 적용해줘.'
+];
+const MISSIONS=['최고 점수 저장','목표 시간 무작위','축하 효과'];
+const MISSION_REQUESTS=[
+ '최고 점수를 이 브라우저에 저장하고 화면에 보여줘.',
+ '목표 시간의 기존 5초·10초·15초 선택지는 그대로 유지하고, ‘무작위’ 선택지를 추가해줘. ‘무작위’를 선택했을 때만 매 도전 시작 전에 5~20초 사이의 정수(5초와 20초 포함)를 무작위로 정하고, 정해진 목표 시간을 화면에 보여줘.',
+ '목표 시간과의 차이가 0.1초 이내이면 축하 애니메이션을 보여줘.'
+];
+const ROLES = ['게임에 필요한 규칙을 찾아냈다.','AI에게 원하는 것을 설명했다.','AI가 만든 게임을 테스트했다.','문제를 발견하고 수정했다.','나만의 아이디어로 게임을 발전시켰다.'];
+const ENJOY = ['게임의 규칙과 아이디어 생각하기','테마와 화면 꾸미기','AI에게 원하는 것을 설명하기','게임을 테스트하고 오류 해결하기','친구의 게임 체험하기'];
+const PROMPT_KINDS=['first','fix','style','fixStyle','feature','fixFeature','fun','fixFun','ask','idea','fixIdea'];
+const INSTANCE_SUFFIX=document.documentElement.dataset.instanceKey||'';
+const STUDENT_KEY='stopwatch-vibe-step-lesson.student.v1'+INSTANCE_SUFFIX;
+const SETTINGS_KEY='stopwatch-vibe-step-lesson.settings.v1';
+function freshState(){return {schemaVersion:3,step:1,furthest:1,student:{number:'',name:'',classNo:''},think:'',observations:{goal:'',start:'',stop:'',score:'',restart:''},gameName:'',playerName:'',checks:Array(TESTS.length).fill(false),error:'',styleTargets:Array(STYLE_TARGETS.length).fill(false),theme:THEMES[0],background:BACKGROUNDS[0],styleChange:'',errorStyle:'',featureMissions:Array(FEATURES.length).fill(false),featureDetail:'',errorFeature:'',funMissions:Array(MISSIONS.length).fill(false),funDetail:'',errorFun:'',idea:'',ideaChecks:Array(3).fill(false),errorIdea:'',game:{name:'',intro:'',changes:''},friend:'',submitted:false,reflectionChecks:Array(ROLES.length).fill(false),enjoy:'',reflectionLine:'',lineEdited:false,closingThink:'',promptEdits:Object.fromEntries(PROMPT_KINDS.map(k=>[k,''])),promptEdited:Object.fromEntries(PROMPT_KINDS.map(k=>[k,false]))};}
+function external(url,label,classes='primary'){return `<a class="btn ${classes}" href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">${label} <span aria-hidden="true">↗</span><span class="sr-only"> (새 탭)</span></a>`;}
+const LEGACY_KEY="stopwatch-vibe-class-mvs8z0ty-shl37b";
+const LEGACY_FEATURE_KEYS=["featureSound", "blindTimerFeature", "timerSpeedFeature"];
+const LEGACY_MISSION_KEYS=["check_8", "check_10", "check_19"];
+
+const $ = (selector,root=document)=>root.querySelector(selector);
+const $$ = (selector,root=document)=>Array.from(root.querySelectorAll(selector));
+const escapeHTML = value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clean = value=>String(value??'').trim();
+let storageOK=true,toastTimer,copyReturnFocus=null;
+function readStored(key){try{const raw=localStorage.getItem(key);return raw?JSON.parse(raw):null;}catch(error){storageOK=false;return null;}}
+/* 저장 데이터는 정해진 키와 자료형만 복원합니다. */
+function restoreShape(template,saved){
+  if(Array.isArray(template)) return template.map((v,i)=>restoreShape(v,Array.isArray(saved)?saved[i]:undefined));
+  if(template&&typeof template==='object') return Object.fromEntries(Object.keys(template).map(k=>[k,restoreShape(template[k],saved&&typeof saved==='object'?saved[k]:undefined)]));
+  if(typeof saved!==typeof template)return template;
+  if(typeof template==='string')return saved.slice(0,20000);
+  if(typeof template==='number')return Number.isFinite(saved)?saved:template;
+  return saved;
+}
+function safeURL(value){try{const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password?u.href:'';}catch(error){return '';}}
+const existingState=readStored(STUDENT_KEY);
+let state=restoreShape(freshState(),existingState);
+if(existingState&&existingState.schemaVersion!==3){
+ const oldMissions=Array.isArray(existingState.funMissions)?existingState.funMissions:[];
+ if(existingState.schemaVersion===2){
+  state.featureMissions=[2,3,4].map(i=>oldMissions[i]===true);
+  state.funMissions=[0,1,5].map(i=>oldMissions[i]===true);
+ }else{
+  if(Array.isArray(existingState.styleTargets))state.styleTargets=[0,1,-1,4].map(i=>i>=0&&existingState.styleTargets[i]===true);
+  state.featureMissions=[3,4,5].map(i=>oldMissions[i]===true);
+  state.funMissions=[0,2,6].map(i=>oldMissions[i]===true);
+  for(const kind of ['first','style']){state.promptEdited[kind]=false;state.promptEdits[kind]='';}
+ }
+ for(const kind of ['fun','fixFun']){state.promptEdited[kind]=false;state.promptEdits[kind]='';}
+ if(state.step>=8)state.step++;
+ if(state.furthest>=8)state.furthest++;
+ state.schemaVersion=3;
+}
+if(!existingState&&!document.documentElement.dataset.instanceKey){
+ const legacy=readStored(LEGACY_KEY);
+ if(legacy&&typeof legacy==='object'){
+  const text=key=>typeof legacy[key]==='string'?legacy[key].slice(0,12000):'';
+  state.student.name=text('student');state.student.classNo=text('classNo');
+  state.gameName=text('gameName');state.playerName=text('playerName');
+  state.theme=THEMES.includes(text('theme'))?text('theme'):THEMES[0];
+  state.background=BACKGROUNDS.includes(text('background'))?text('background'):BACKGROUNDS[0];
+  state.styleChange=text('customDesign');
+  state.featureDetail=text('customFeature');state.funDetail=text('customFun');
+  state.idea=text('geminiIdea');
+  state.error=text('bug1');state.errorStyle=text('bug3');state.errorFeature=text('bug2');state.errorFun=text('bug4');state.errorIdea=text('bug5');
+  state.featureMissions=LEGACY_FEATURE_KEYS.map(key=>legacy[key]===true);
+  state.funMissions=LEGACY_MISSION_KEYS.map(key=>legacy[key]===true);
+ }
+}
+state.step=Math.max(1,Math.min(STEPS.length,Math.round(state.step)));state.furthest=Math.max(state.step,Math.min(STEPS.length,Math.round(state.furthest)));
+let settings=restoreShape(DEFAULT_SETTINGS,readStored(SETTINGS_KEY));
+settings.title=clean(settings.title)||DEFAULT_SETTINGS.title;settings.gemini=safeURL(settings.gemini)||DEFAULT_SETTINGS.gemini;settings.padlet=safeURL(settings.padlet);
+const params=new URLSearchParams(location.search);
+let teacherMode=params.get('teacher')==='1'||location.hash==='#teacher';
+let invalidURLSetting=false;
+for(const [param,key] of [['title','title'],['class','className'],['padlet','padlet'],['gemini','gemini']]){
+  if(!params.has(param))continue;
+  const value=clean(params.get(param));
+  if(key==='padlet'||key==='gemini'){
+    const url=safeURL(value);if(url||(key==='padlet'&&!value))settings[key]=url;else invalidURLSetting=true;
+  }else settings[key]=value.slice(0,key==='title'?100:60)||(key==='title'?DEFAULT_SETTINGS.title:'');
+}
+function writeStored(key,value){try{localStorage.setItem(key,JSON.stringify(value));storageOK=true;return true;}catch(error){storageOK=false;return false;}}
+function updateSaveStatus(){
+  $('#save-status').textContent=storageOK?'기기에 자동 저장됨':'저장할 수 없음';
+  $('#save-status').classList.toggle('failed',!storageOK);$('#storage-warning').hidden=storageOK;
+}
+function save(){writeStored(STUDENT_KEY,state);updateSaveStatus();}
+function toast(message){clearTimeout(toastTimer);$('#toast').textContent=message;$('#toast').hidden=false;toastTimer=setTimeout(()=>{$('#toast').hidden=true;},3200);}
+
+function field(path,label,placeholder='',type='textarea',rows=2){
+  const id='field-'+path.replaceAll('.','-');const value=getPath(state,path);
+  return `<label class="field" for="${id}"><span>${label}</span>${type==='input'?`<input id="${id}" data-bind="${path}" value="${escapeHTML(value)}" placeholder="${escapeHTML(placeholder)}" maxlength="2000">`:`<textarea id="${id}" data-bind="${path}" placeholder="${escapeHTML(placeholder)}" rows="${rows}" maxlength="12000">${escapeHTML(value)}</textarea>`}</label>`;
+}
+function getPath(object,path){return path.split('.').reduce((v,k)=>v?.[k],object);}
+function setPath(object,path,value){const keys=path.split('.');let target=object;keys.slice(0,-1).forEach(k=>target=target[k]);target[keys.at(-1)]=value;}
+function choices(path,items,{checkbox=false,chip=false}={}){
+  return `<div class="${chip?'chips':checkbox?'check-list':'choices'}" role="group" aria-label="${path==='closingThink'?'다시 생각해 본 사람의 역할':path==='enjoy'?'가장 재미있었던 순간':path==='reflectionChecks'?'내가 직접 한 일':path==='think'?'AI 시대에 사람의 역할':path==='checks'?'게임 테스트':path==='styleTargets'?'변경할 항목 · 여러 개 선택 가능':path==='featureMissions'?'추가할 기능 · 여러 개 선택 가능':path==='funMissions'?'추가할 재미 · 여러 개 선택 가능':'활동 확인'}">${items.map((label,i)=>{
+    const bind=checkbox?`${path}.${i}`:path;const value=checkbox?'':label;const checked=checkbox?getPath(state,bind):getPath(state,path)===label;
+    return `<label class="${chip?'chip':'choice'}"><input type="${checkbox?'checkbox':'radio'}" name="${path}" data-bind="${bind}" value="${escapeHTML(value)}" ${checked?'checked':''}><span>${escapeHTML(label)}</span></label>`;
+  }).join('')}</div>`;
+}
+function numbered(items){return `<ol class="number-list">${items.map(t=>`<li><span>${t}</span></li>`).join('')}</ol>`;}
+
+function selectField(path,label,items){const id='field-'+path.replaceAll('.','-');return `<label class="field" for="${id}"><span>${label}</span><select id="${id}" data-bind="${path}">${items.map(text=>`<option value="${escapeHTML(text)}" ${getPath(state,path)===text?'selected':''}>${escapeHTML(text)}</option>`).join('')}</select></label>`;}
+function clockArt(){return `<svg class="clock-art" aria-hidden="true" viewBox="0 0 120 120"><rect x="49" y="3" width="22" height="9" rx="3" fill="#b9efce"/><path d="M60 12v8m32 9 8-8" stroke="#b9efce" stroke-width="7"/><circle cx="60" cy="67" r="43" fill="none" stroke="#b9efce" stroke-width="7"/><path d="M60 39v28l18 12" stroke="#b9efce" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="60" cy="67" r="4" fill="#b9efce"/></svg>`;}
+function basicStructure(){return `<dl class="structure">${[['플레이 방식','혼자 도전하기'],['목표 시간','5초 · 10초 · 15초'],['진행 순서','목표 선택 → 시작 → 정지 → 결과'],['점수','100 − 차이(초) × 20, 최저 0점']].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>`;}
+function errorCard(path,kind,placeholder){return `<section class="card"><h3 style="margin-bottom:12px">문제가 있다면 고쳐요</h3>${field(path,'어떤 문제가 생겼나요?',placeholder)}<p class="small muted">언제, 무엇을 했는데, 어떤 일이 생겼는지 적어요. 문제가 없다면 다음 단계로 가세요.</p></section>${promptCard(kind,'문제 해결 요청문',true)}`;}
+function promptCard(kind,title='Gemini에 보낼 요청문',compact=false){return `<section class="card prompt-card ${compact?'compact':''}" aria-label="${title}"><div class="prompt-top"><h3>${title}</h3><button class="btn primary" data-copy="${kind}" id="copy-${kind}">⧉ 프롬프트 복사</button></div><div id="warning-${kind}" class="note amber missing" role="status" hidden></div><label class="prompt-edit-label" for="prompt-${kind}">✎ 아래 프롬프트를 클릭해서 직접 편집하세요</label><textarea id="prompt-${kind}" class="prompt-text" data-bind="promptEdits.${kind}" aria-describedby="edit-${kind}" rows="${compact?6:10}" spellcheck="false">${escapeHTML(getPrompt(kind))}</textarea><div class="prompt-bottom"><span class="small" id="edit-${kind}"></span><button class="btn soft" data-restore-prompt="${kind}" style="font-size:13px">자동 생성으로 되돌리기</button></div></section>`;}
+const renderers={
+ 1:()=>`<section class="card student-bar" aria-label="학생 정보"><span class="student-label">나의 활동지</span><div class="student-fields"><label>학번<input data-bind="student.number" aria-label="학번" placeholder="예: 10101" value="${escapeHTML(state.student.number)}" maxlength="30"></label><label>이름 또는 별명<input data-bind="student.name" aria-label="이름 또는 별명" placeholder="이름 입력" value="${escapeHTML(state.student.name)}" maxlength="60"></label></div><span class="local-note">입력 내용은<br>이 브라우저에만 저장돼요.</span></section><div class="layout equal"><div class="stack"><section class="card intro-card"><div class="intro-copy"><div class="card-label">TODAY'S QUEST</div><h3>말로 설명하고,<br>게임으로 만나요.</h3><p>AI와 함께 만드는 초맞추기 게임<br>기획 → 제작 → 테스트 → 나의 작품</p></div>${clockArt()}</section><section class="card"><h3 style="margin-bottom:14px">AI 시대에 필요한 네 가지 힘</h3><div class="skills">${[['💡','질문하는 힘','무엇을 만들지 생각하기'],['💬','설명하는 힘','원하는 것을 전달하기'],['🔍','판단하는 힘','AI의 결과를 확인하기'],['🔄','개선하는 힘','더 좋은 결과로 발전시키기']].map(([icon,title,detail])=>`<div class="skill"><span class="emoji">${icon}</span><div><strong>${title}</strong><span>${detail}</span></div></div>`).join('')}</div></section></div><section class="card"><div class="card-label">먼저, 나의 생각은?</div><p class="question">AI가 코드를 모두 만들어 준다면,<br>사람은 무엇을 해야 할까요?</p>${choices('think',THINK)}<p id="think-hint" class="small muted" style="margin-top:12px"></p></section></div><div class="note step-bottom"><strong>바이브코딩이란?</strong> 만들고 싶은 것을 AI에게 말로 설명하고, 만들어진 결과를 확인하며 원하는 방향으로 수정하는 개발 방식이에요.</div>`,
+ 2:()=>`<div class="layout"><div class="stack"><section class="card"><div class="card-title"><h3>먼저, 5초에 도전해요</h3><span class="pill">TRY IT</span></div><p class="small muted">시작을 누르고 5초라고 생각되는 순간 정지해 보세요. 시간을 숨기고 감으로 도전해도 좋아요.</p><div class="demo-board"><span class="pill">목표 5초</span><output id="demo-time" aria-label="경과 시간">0.00초</output><div class="button-row"><button class="btn primary" id="demo-start" data-demo="start">시작</button><button class="btn navy" id="demo-stop" data-demo="stop" disabled>정지</button><button class="btn" data-demo="reset">다시하기</button></div><label class="choice" style="margin-top:15px"><input type="checkbox" id="demo-hide"><span>흐르는 시간 숨기기</span></label><p id="demo-result" class="small" aria-live="polite" style="margin-top:15px">시작 버튼을 눌러 보세요.</p></div><p class="small muted">이 체험의 기록은 저장되지 않아요. 이제 나만의 게임을 설계할 차례예요.</p></section><section class="card"><h3 style="margin-bottom:15px">기본 게임의 약속</h3>${basicStructure()}</section></div><section class="card"><div class="card-title"><h3>내가 발견한 다섯 가지 규칙</h3><span class="pill">OBSERVE</span></div>${OBS.map(([key,label,ph],i)=>field('observations.'+key,`<b class="field-index">${i+1}</b>${label}`,ph,'input')).join('')}<div class="note green">누가 무엇을 하고, 어떤 결과를 보는지 생각하면 게임을 더 정확하게 설명할 수 있어요.</div></section></div>`,
+ 3:()=>`<div class="layout equal"><div class="stack"><section class="card"><h3 style="margin-bottom:15px">혼자 하는 기본 게임</h3>${basicStructure()}</section><section class="card"><h3 style="margin-bottom:12px">나의 규칙 탐험 메모</h3>${OBS.map(([key,label])=>`<p class="small"><strong>${label}</strong><br>${escapeHTML(clean(state.observations[key])||'아직 적지 않았어요.')}</p>`).join('')}</section></div><section class="card"><div class="card-title"><h3>내 게임의 첫 모습 정하기</h3><span class="pill">BLUEPRINT</span></div>${field('gameName','① 내 게임 이름','예: 10초에 도전!','input')}${field('playerName','② 플레이어 기본 이름','예: 시간의 달인','input')}<div class="note step-bottom">빈 이름은 ‘나만의 초맞추기’, ‘플레이어’로 제작돼요. 입력한 내용은 다음 단계의 제작 프롬프트에 들어가요.</div></section></div>`,
+ 4:()=>`<div class="layout"><div class="stack"><section class="card"><div class="card-title"><h3>이 순서대로 따라 해요</h3><span class="pill">BUILD</span></div>${numbered(GEMINI_GUIDE.map(escapeHTML))}<div class="button-row step-bottom">${external(settings.gemini,'Gemini 열기')}</div><p class="small muted" style="margin-top:13px">인터넷 연결과 사용 가능한 계정이 필요해요. Canvas가 보이지 않으면 선생님께 알려 주세요.</p></section><div class="note">게임 이름이나 플레이어 이름을 바꾸려면 <button class="btn ghost" data-go="3">STEP 3으로 이동</button></div></div>${promptCard('first','기본 게임 제작 프롬프트')}</div>`,
+ 5:()=>`<div class="layout equal"><section class="card"><div class="card-title"><h3>직접 플레이하며 확인해요</h3><span class="count" id="test-count"></span></div>${choices('checks',TESTS,{checkbox:true})}<div class="note step-bottom">예를 들어 목표가 10초, 기록이 9.5초라면 차이는 0.5초, 점수는 90점이에요. 10.5초에 멈춰도 같은 점수예요.</div></section><div class="stack">${errorCard('error','fix','예: 정지를 눌러도 기록이 나오지 않아요.')}</div></div>`,
+ 6:()=>`<div class="layout equal"><section class="card"><div class="card-title"><h3>어떤 모습이나 소리를 바꾸고 싶나요?</h3><span class="pill">DESIGN MISSION</span></div><p class="small muted" style="margin-bottom:12px">여러 개를 선택할 수 있어요. 고른 항목과 입력한 내용이 프롬프트에 반영돼요.</p>${choices('styleTargets',STYLE_TARGETS,{checkbox:true,chip:true})}<div style="margin-top:20px">${selectField('theme','원하는 디자인 테마',THEMES)}${selectField('background','배경색',BACKGROUNDS)}${field('styleChange','나만의 디자인 요청 · 선택','예: 숫자와 버튼을 더 크고 둥글게 만들어 줘.')}</div><p class="small muted">‘직접 정하기’를 골랐다면 위 칸에 구체적으로 적어요. 효과음은 선택만 해도 프롬프트에 반영돼요.</p></section>${promptCard('style','디자인 업그레이드 프롬프트',true)}</div>`,
+ 7:()=>`<div class="layout equal"><section class="card"><div class="card-title"><h3>넣고 싶은 기능을 골라요!</h3><span class="pill">FEATURES</span></div><p class="small muted" style="margin-bottom:13px">여러 개를 선택할 수 있어요. 선택·해제한 내용이 기능 추가 프롬프트에 바로 반영돼요.</p>${choices('featureMissions',FEATURES,{checkbox:true})}<div style="margin-top:18px">${field('featureDetail','나만의 기능 아이디어 · 선택','예: 배속은 게임을 시작하기 전에 선택하게 해줘.')}</div><div class="note">블라인드 타이머는 게임 시작 전에 ‘3초 후 숨김’ 또는 ‘처음부터 숨김’을 선택하게 해요. 목표 시간은 계속 보이고, 정지하면 기록과 결과가 나와요. 배속 조절은 게임에서 느림(0.5배)·보통(1배)·빠름(2배)을 선택하게 해요.</div></section>${promptCard('feature','기능 추가 프롬프트',true)}</div>`,
+ 8:()=>`<div class="layout equal"><section class="card"><div class="card-title"><h3>넣고 싶은 재미 요소를 골라요!</h3><span class="pill">FUN</span></div><p class="small muted" style="margin-bottom:13px">여러 개를 선택할 수 있어요. 선택·해제한 내용이 재미 추가 프롬프트에 바로 반영돼요.</p>${choices('funMissions',MISSIONS,{checkbox:true})}<div style="margin-top:18px">${field('funDetail','나만의 재미 아이디어 · 선택','예: 정확히 맞히면 특별한 별을 보여줘.')}</div></section>${promptCard('fun','재미 추가 프롬프트',true)}</div>`,
+ 9:()=>`<div class="layout equal"><div class="stack"><section class="card"><div class="card-title"><h3>① 먼저, 아이디어만 추천받아요</h3><span class="pill">ASK GEMINI</span></div><p class="small muted">지금까지 게임을 만든 같은 Gemini 대화에 질문해요. 코드를 바로 바꾸기보다 추천을 먼저 읽어 보세요.</p><div class="button-row step-bottom">${external(settings.gemini,'Gemini 열기','soft')}</div></section>${promptCard('ask','아이디어 추천 질문',true)}<section class="card"><h3 style="margin-bottom:13px">② 마음에 드는 아이디어 고르기</h3>${field('idea','추천 중 내가 고른 아이디어','Gemini의 추천에서 마음에 드는 아이디어를 복사해 붙여 넣어요.')}<div class="note green">붙여 넣은 아이디어가 오른쪽 제작 프롬프트에 들어가요. 내 게임에 어울리게 직접 고쳐도 좋아요.</div></section></div><div class="stack">${promptCard('idea','③ 선택한 아이디어 제작 프롬프트',true)}<section class="card"><h3 style="margin-bottom:13px">④ 마지막으로 테스트해요</h3>${choices('ideaChecks',['선택한 아이디어가 게임에 추가됐어요.','기존 기능과 디자인이 유지돼요.','게임을 다시 실행해 새 아이디어를 확인했어요.'],{checkbox:true})}</section>${errorCard('errorIdea','fixIdea','예: 새 아이디어를 넣은 뒤 다시하기가 작동하지 않아요.')}</div></div>`,
+ 10:()=>`<div class="layout equal"><div class="stack"><section class="card"><div class="card-title"><h3>MY GAME · 나의 게임 소개</h3><span class="pill">CREATOR</span></div>${field('game.name','최종 게임 제목','예: 시간을 잡아라!','input')}${field('game.intro','게임 한 줄 소개','예: 감으로 목표 시간을 맞히는 우주 테마 게임')}${field('game.changes','내가 바꾸거나 추가한 기능','블라인드 모드, 효과음 등 나만의 특징을 소개해요.')}<button class="btn primary full" data-copy="intro">⧉ 내 게임 소개 복사</button></section><section class="card"><h3 style="margin-bottom:13px">친구의 아이디어 발견하기</h3>${field('friend','친구 게임에서 재미있었던 부분 · 선택','예: 목표에 가까울 때 별이 반짝이는 부분')}</section></div><section class="card"><h3 style="margin-bottom:16px">완성된 작품 제출하기</h3>${numbered(['Gemini Canvas에서 완성된 게임의 <strong>HTML 파일을 다운로드</strong>해요.','선생님이 안내한 패들렛에 접속해요.','<strong>학번·이름·게임 제목</strong>과 게임 소개를 적어요.','다운로드한 HTML 파일을 첨부해요.','게시물과 첨부 파일을 확인해요.'])}<div class="step-bottom">${settings.padlet?external(settings.padlet,'패들렛에 제출하기'):'<div class="note">선생님이 안내한 패들렛에 접속하세요.</div>'}</div><label class="choice step-bottom"><input type="checkbox" data-bind="submitted" ${state.submitted?'checked':''}><span>패들렛 게시물과 첨부 파일을 확인했어요.</span></label><p id="submit-hint" class="small muted" style="margin-top:10px"></p><p class="small muted" style="margin-top:14px">이 활동지에서 파일을 직접 업로드하거나 실제 제출 여부를 확인하지는 않아요.</p></section></div>`,
+  11:()=>`<div class="layout equal"><div class="stack"><section class="card"><div class="card-title"><h3>01 · 내가 직접 한 일</h3></div>${choices('reflectionChecks',ROLES,{checkbox:true})}</section><section class="card"><h3 style="margin-bottom:14px">02 · 가장 재미있었던 순간</h3>${choices('enjoy',ENJOY)}<div style="margin-top:18px">${field('reflectionLine','03 · 오늘의 한 줄','재미있었던 순간을 고르면 한 줄이 만들어져요.')}</div><p class="small muted">나의 말로 직접 고쳐 써도 좋아요.</p></section></div><div class="stack"><section class="card"><h3 style="margin-bottom:14px">처음의 질문, 다시 생각해 볼까요?</h3><div class="note" style="margin-bottom:15px"><strong>처음 나의 생각</strong><br>${escapeHTML(state.think||'처음에는 선택하지 않았어요.')}</div><p class="small muted" style="margin-bottom:13px">AI가 코드를 모두 만들어 준다면 사람은 무엇을 해야 할까요? 지금의 생각을 골라도 좋아요.</p>${choices('closingThink',THINK)}</section><section class="card"><div class="closing-message">바이브코딩에서는 <strong>무엇을 만들지 생각하고, 원하는 것을 설명하고, 결과를 확인하고, 더 좋은 방향으로 바꾸는 과정</strong>에서 사람의 역할이 중요해요.<br>AI에게 모든 것을 맡기는 것이 아니에요.</div></section></div></div><div class="end-banner"><strong>오늘, 나는 게임을 만든 사람이에요. ⏱️</strong><span class="small">나의 생각을 저장하고, 다음 시간에 만나요!</span></div><p class="small muted" style="margin-top:12px">아래 버튼을 누르면 작성한 활동 내용이 저장되고 PDF 파일이 바로 다운로드돼요.</p>`
+};
+function selectedStyleTargets(){return STYLE_TARGETS.filter((_,i)=>state.styleTargets[i]);}
+function selectedFeatures(){return FEATURES.filter((_,i)=>state.featureMissions[i]);}
+function selectedFunMissions(){return MISSIONS.filter((_,i)=>state.funMissions[i]);}
+function firstPrompt(){return `"${clean(state.gameName)||'나만의 초맞추기'}" 초맞추기 게임을 HTML 한 파일로 만들어줘. 혼자 하는 게임이야.\n- 플레이어 이름 입력칸을 만들고 기본 이름은 "${clean(state.playerName)||'플레이어'}"로 해줘. 입력한 이름을 게임 화면에 보여줘.\n- 목표 시간은 5초·10초·15초 중 선택하게 해줘.\n- 시작·정지·다시하기 버튼을 만들어줘.\n- 정지하면 실제 기록·목표와의 차이·점수를 보여줘. 차이는 절댓값으로 계산해줘.\n- 점수는 100에서 차이(초)×20을 뺀 값, 최저 0점으로 해줘.\n- 다시하기는 진행 중인 타이머와 이전 결과를 초기화해줘.\n\n외부 라이브러리 없이 HTML·CSS·JavaScript를 하나의 파일에 넣고, 간단하고 안정적인 전체 실행 코드를 보여줘.`;}
+function generatedPrompt(kind){
+ const preserve='기존 시간·기록·점수 계산과 시작·정지·다시하기 기능을 유지하고, 수정된 전체 HTML 코드를 보여줘.';
+ if(kind==='first')return firstPrompt();
+ const errors={fix:'error',fixStyle:'errorStyle',fixFeature:'errorFeature',fixFun:'errorFun',fixIdea:'errorIdea'};
+ if(errors[kind])return `초맞추기 게임에서 발견한 문제: ${clean(state[errors[kind]])||'[발견한 문제를 적어 주세요]'}\n이 문제를 수정해줘. ${preserve}`;
+ if(kind==='style'){
+  const requests=[];const targets=selectedStyleTargets();
+  if(targets.includes('테마'))requests.push('테마: '+state.theme);
+  if(targets.includes('배경색'))requests.push('배경색: '+state.background);
+  if(targets.includes('효과음'))requests.push('게임 시작·정지·결과에 맞는 효과음을 넣어줘. 외부 음원 파일 없이 브라우저에서 간단한 소리를 만들어줘.');
+  if(targets.includes('버튼 모양')&&!clean(state.styleChange))requests.push('버튼은 크고 둥글게 만들어줘.');
+  if(clean(state.styleChange))requests.push(clean(state.styleChange));
+  return `앞서 만든 초맞추기 게임에서 선택한 항목을 바꿔줘.\n변경 항목: ${targets.join(', ')||'[항목을 선택해 주세요]'}\n${requests.map(v=>'- '+v).join('\n')}\n${preserve}`;
+ }
+ if(kind==='feature'||kind==='fun'){const feature=kind==='feature';const requests=(feature?FEATURE_REQUESTS:MISSION_REQUESTS).filter((_,i)=>(feature?state.featureMissions:state.funMissions)[i]);const detail=clean(feature?state.featureDetail:state.funDetail);if(detail)requests.push(detail);return `앞서 만든 초맞추기 게임에 다음 ${feature?'기능':'재미 요소'}를 모두 추가해줘.\n${requests.length?requests.map(v=>'- '+v).join('\n'):'[추가할 항목을 선택하거나 직접 적어 주세요]'}\n${preserve}`;}
+ if(kind==='ask')return `지금까지 같은 대화에서 만든 "${clean(state.gameName)||'나만의 초맞추기'}" 게임에 추가할 만들기 쉬운 디자인 아이디어 2개와 기능 아이디어 2개를 짧게 추천해줘. 외부 API 없이 만들 수 있는 아이디어로 알려주고, 지금은 코드를 수정하지 말아줘.`;
+ if(kind==='idea')return `지금까지 만든 초맞추기 게임에 아래 아이디어를 추가해줘.\n${clean(state.idea)||'[추천받은 아이디어를 붙여 넣어 주세요]'}\n기존 디자인도 유지해줘. ${preserve}`;
+ if(kind==='intro')return `게임 제목: ${clean(state.game.name)||clean(state.gameName)||'나만의 초맞추기'}\n학번: ${clean(state.student.number)||'(미입력)'}\n이름: ${clean(state.student.name)||'(미입력)'}\n\n게임 한 줄 소개\n${clean(state.game.intro)||'(미입력)'}\n\n추가하거나 바꾼 기능\n${clean(state.game.changes)||'(미입력)'}`;
+ return '';
+}
+function getPrompt(kind){
+ // A manually edited prompt is copied and saved exactly as typed.
+ if(state.promptEdited[kind])return state.promptEdits[kind];
+ const text=generatedPrompt(kind);
+ const tabletRequest='태블릿 가로화면 보기좋게 만들어줘';
+ if(!PROMPT_KINDS.includes(kind)||kind==='ask'||!clean(text)||text.includes(tabletRequest))return text;
+ return text+'\n\n'+tabletRequest;
+}
+function promptWarning(kind){
+ const errors={fix:'error',fixStyle:'errorStyle',fixFeature:'errorFeature',fixFun:'errorFun',fixIdea:'errorIdea'};
+ if(errors[kind]&&!clean(state[errors[kind]]))return '문제가 있을 때만 내용을 입력하고 복사해요. 문제가 없다면 다음 단계로 가세요.';
+ if(kind==='style'){
+  const selected=selectedStyleTargets();
+  if(!selected.length)return '변경할 항목을 하나 이상 선택해 주세요.';
+  const needsDetail=(selected.includes('테마')&&state.theme===THEMES[4])||(selected.includes('배경색')&&state.background===BACKGROUNDS[4]);
+  if(needsDetail&&!clean(state.styleChange))return '선택한 항목을 어떻게 바꿀지 나만의 디자인 요청에 적어 주세요.';
+ }
+ if(kind==='feature'&&!selectedFeatures().length&&!clean(state.featureDetail))return '기능을 하나 이상 선택하거나 나만의 기능 아이디어를 적어 주세요.';
+ if(kind==='fun'&&!selectedFunMissions().length&&!clean(state.funDetail))return '재미 요소를 하나 이상 선택하거나 나만의 아이디어를 적어 주세요.';
+ if(kind==='idea'&&!clean(state.idea))return '추천받은 아이디어를 붙여 넣어 주세요.';
+ return '';
+}
+function updateDynamic(){
+ PROMPT_KINDS.forEach(kind=>{const area=$('#prompt-'+kind);if(!area)return;const text=getPrompt(kind);if(area.value!==text)area.value=text;const warning=state.promptEdited[kind]?'':promptWarning(kind);$('#warning-'+kind).textContent=warning;$('#warning-'+kind).hidden=!warning;$('#copy-'+kind).disabled=!!warning||!clean(text);$('#edit-'+kind).textContent=state.promptEdited[kind]?(storageOK?'직접 편집한 내용을 이 기기에 저장했어요.':'직접 편집 중 · 저장할 수 없어 복사가 필요해요.')+' 다른 답변을 바꿔도 유지돼요.':'클릭해서 바로 편집할 수 있어요. 수정 내용은 이 기기에 자동 저장돼요.';});
+ if(state.step===1)$('#think-hint').textContent=state.think?'지금의 생각을 기록했어요.':'지금의 생각을 골라요. 정답·오답을 판정하지 않아요.';
+ if(state.step===5)$('#test-count').textContent=state.checks.filter(Boolean).length+'/'+TESTS.length+'개 확인';
+ if(state.step===10)$('#submit-hint').textContent=state.submitted?'나의 확인 표시가 저장됐어요. 실제 제출은 패들렛에서 확인해요.':'패들렛에서 게시물과 파일을 확인한 뒤 표시해요.';
+}
+let demoStart=0,demoElapsed=0,demoRunning=false,demoFrame=0;
+function paintDemo(){const display=$('#demo-time');if(!display)return;const elapsed=demoRunning?(performance.now()-demoStart)/1000:demoElapsed;display.textContent=$('#demo-hide')?.checked&&demoRunning?'?.??초':elapsed.toFixed(2)+'초';}
+function demoTick(){paintDemo();if(demoRunning)demoFrame=requestAnimationFrame(demoTick);}
+function stopDemo(){cancelAnimationFrame(demoFrame);demoRunning=false;}
+function handleDemo(action){
+ if(action==='start'){if(demoRunning)return;demoElapsed=0;demoStart=performance.now();demoRunning=true;$('#demo-result').textContent='5초를 느껴 보세요!';$('#demo-start').disabled=true;$('#demo-stop').disabled=false;demoTick();}
+ if(action==='stop'&&demoRunning){demoElapsed=(performance.now()-demoStart)/1000;stopDemo();paintDemo();const difference=Math.abs(demoElapsed-5);$('#demo-result').textContent=`기록 ${demoElapsed.toFixed(2)}초 · 차이 ${difference.toFixed(2)}초 · 점수 ${Math.max(0,100-difference*20).toFixed(1)}점`;$('#demo-start').disabled=false;$('#demo-stop').disabled=true;}
+ if(action==='reset'){stopDemo();demoElapsed=0;paintDemo();$('#demo-result').textContent='시작 버튼을 눌러 보세요.';$('#demo-start').disabled=false;$('#demo-stop').disabled=true;}
+}
+
+
+document.addEventListener('change',event=>{if(event.target.id==='demo-hide')paintDemo();});
+let printingWorksheet=false;
+function restoreAfterPrint(){if(printingWorksheet){printingWorksheet=false;document.body.classList.remove('printing-all');render();}}
+function printWorksheet(){
+ stopDemo();printingWorksheet=true;document.body.classList.add('printing-all');
+ $('#main').innerHTML=STEPS.map((step,i)=>`<section class="print-step"><div class="page-head"><div><div class="step-kicker">STEP ${String(i+1).padStart(2,'0')}</div><h2>${step[1]} ${step[2]}</h2></div></div>${renderers[i+1]()}</section>`).join('');
+ const current=state.step;for(let i=1;i<=STEPS.length;i++){state.step=i;updateDynamic();}state.step=current;
+ $$('#main textarea').forEach(el=>{el.style.height=el.scrollHeight+'px';});
+ try{window.print();}catch(error){restoreAfterPrint();toast('브라우저의 인쇄 메뉴를 사용해 주세요.');}
+}
+window.addEventListener('afterprint',restoreAfterPrint);
+function downloadWorksheet(){
+ const clone=document.documentElement.cloneNode(true);
+ clone.dataset.instanceKey='-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8);
+ clone.querySelector('#main').innerHTML='';clone.querySelector('#step-nav').innerHTML='';clone.querySelector('#footer-nav').innerHTML='';
+ clone.querySelectorAll('dialog').forEach(el=>el.removeAttribute('open'));
+ clone.querySelectorAll('input,textarea').forEach(el=>{el.value='';el.removeAttribute('value');el.removeAttribute('checked');if(el.tagName==='TEXTAREA')el.textContent='';});
+ const blob=new Blob(['<!DOCTYPE html>\n',clone.outerHTML],{type:'text/html;charset=utf-8'});
+ const url=URL.createObjectURL(blob);const link=document.createElement('a');link.href=url;link.download='초맞추기게임_수업용_빈활동지.html';document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);toast('수업용 빈 활동지를 다운로드했어요.');
+}
+
+function render(moveFocus=false){
+ const n=state.step;const [label,icon,title,desc,minutes,accent]=STEPS[n-1];
+ document.documentElement.style.setProperty('--accent',accent);
+ $('#lesson-title').textContent=settings.title;document.title=settings.title+' | 바이브코딩 활동지';
+ $('#class-tag').textContent=settings.className;$('#class-tag').hidden=!settings.className;$('#teacher-trigger').hidden=!teacherMode;
+ $('#step-nav').innerHTML=STEPS.map(([name],i)=>`<button class="step-tab ${i+1<=state.furthest?'visited':''}" data-go="${i+1}" ${i+1===n?'aria-current="step"':''} aria-label="STEP ${i+1}. ${name}"><span class="step-num">${String(i+1).padStart(2,'0')}</span><span>${name}</span></button>`).join('');
+ $('#journey').setAttribute('aria-valuemax',STEPS.length);$('#journey').setAttribute('aria-valuenow',n);$('#journey').setAttribute('aria-valuetext',`STEP ${n}/${STEPS.length}, ${label}`);$('#journey-fill').style.width=n/STEPS.length*100+'%';
+ $('#main').innerHTML=`<div class="page-head"><div><div class="step-kicker">STEP ${String(n).padStart(2,'0')} ${'· '+['DISCOVER','EXPLORE','DESIGN','BUILD','TEST','STYLE','FEATURES','FUN','IDEAS','SHARE','REFLECT'][n-1]}</div><h2>${icon} ${title}</h2><p class="page-desc">${desc}</p></div><div class="head-meta"><span class="time">약 ${minutes}분</span><span class="position"><strong>${String(n).padStart(2,'0')}</strong> / ${STEPS.length}</span></div></div>${renderers[n]()}`;
+ $('#footer-nav').innerHTML=`<div class="footer-left"><button class="btn" data-action="prev" ${n===1?'disabled':''}>← 이전 단계</button><span class="footer-hint">${n===STEPS.length?'다시 보고 싶은 단계로 자유롭게 이동해요.':'입력한 내용은 자동 저장돼요.'}</span></div>${n<STEPS.length?`<button class="btn primary footer-next" data-action="next">${n===1?'규칙 탐험 시작':'다음 단계'} <span aria-hidden="true">→</span></button>`:'<button class="btn navy footer-next" data-action="finish">오늘의 활동 저장 · PDF 다운로드</button>'}`;
+ $$('.top-move [data-action="prev"]').forEach(b=>b.disabled=n===1);$$('.top-move [data-action="next"]').forEach(b=>b.disabled=n===STEPS.length);
+ updateDynamic();updateSaveStatus();
+ if(moveFocus){window.scrollTo({top:0,behavior:'instant'});$('#main').focus({preventScroll:true});}
+}
+function activityReportBlocks(){
+ const blocks=[],add=(kind,text)=>blocks.push({kind,text:String(text??'')});
+ const answer=(label,value)=>{add('label',label);add('text',clean(value)||'미작성');};
+ const checked=(labels,values)=>labels.map((label,i)=>(values[i]?'[확인] ':'[미확인] ')+label).join('\n');
+ const section=step=>add('heading',step+'. '+STEPS[step-1][0]);
+ const edited=(kind,label)=>{if(state.promptEdited[kind])answer(label,getPrompt(kind));};
+ const date=new Date().toLocaleDateString('ko-KR',{timeZone:'Asia/Seoul',year:'numeric',month:'long',day:'numeric'});
+ add('title','오늘의 활동 기록');add('meta',settings.title+'\n'+date+'\n학번: '+(clean(state.student.number)||'미입력')+' · 이름: '+(clean(state.student.name)||'미입력'));
+ section(1);answer('처음 나의 생각',state.think);
+ section(2);OBS.forEach(([key,label])=>answer(label,state.observations[key]));
+ section(3);answer('내 게임 이름',state.gameName);answer('플레이어 이름',state.playerName);
+ section(4);answer('기본 게임 제작 프롬프트',getPrompt('first'));
+ section(5);answer('게임 테스트',checked(TESTS,state.checks));answer('발견한 문제',state.error);edited('fix','직접 수정한 문제 해결 요청문');
+ section(6);const targets=selectedStyleTargets();answer('선택한 변경 항목',targets.join(', '));if(targets.includes('테마'))answer('테마',state.theme);if(targets.includes('배경색'))answer('배경색',state.background);answer('나만의 디자인 요청',state.styleChange);edited('style','직접 수정한 디자인 프롬프트');
+ section(7);answer('선택한 기능',selectedFeatures().join('\n'));answer('나만의 기능 아이디어',state.featureDetail);edited('feature','직접 수정한 기능 추가 프롬프트');
+ section(8);answer('선택한 재미 요소',selectedFunMissions().join('\n'));answer('나만의 재미 아이디어',state.funDetail);edited('fun','직접 수정한 재미 추가 프롬프트');
+ section(9);answer('내가 고른 아이디어',state.idea);answer('아이디어 테스트',checked(['선택한 아이디어가 게임에 추가됐어요.','기존 기능과 디자인이 유지돼요.','게임을 다시 실행해 새 아이디어를 확인했어요.'],state.ideaChecks));answer('발견한 문제',state.errorIdea);edited('ask','직접 수정한 아이디어 추천 질문');edited('idea','직접 수정한 제작 프롬프트');edited('fixIdea','직접 수정한 문제 해결 요청문');
+ section(10);answer('최종 게임 제목',clean(state.game.name)||state.gameName);answer('게임 한 줄 소개',state.game.intro);answer('바꾸거나 추가한 기능',state.game.changes);answer('친구에게서 발견한 아이디어',state.friend);answer('패들렛 게시물과 첨부 파일 확인',state.submitted?'확인했어요.':'아직 표시하지 않았어요.');
+ section(11);answer('내가 직접 한 일',checked(ROLES,state.reflectionChecks));answer('가장 재미있었던 순간',state.enjoy);answer('오늘의 한 줄',state.reflectionLine);answer('다시 생각해 본 사람의 역할',state.closingThink);
+ return blocks;
+}
+function activityPDFBlob(images,width,height){
+ const encoder=new TextEncoder(),parts=[],offsets=[0];let length=0;
+ const append=value=>{const bytes=typeof value==='string'?encoder.encode(value):value;parts.push(bytes);length+=bytes.length;};
+ const object=(id,head,stream)=>{offsets[id]=length;append(id+' 0 obj\n'+head);if(stream){append('\nstream\n');append(stream);append('\nendstream');}append('\nendobj\n');};
+ append('%PDF-1.4\n%Activity PDF\n');
+ object(1,'<< /Type /Catalog /Pages 2 0 R >>');
+ object(2,'<< /Type /Pages /Count '+images.length+' /Kids ['+images.map((_,i)=>(3+i*3)+' 0 R').join(' ')+'] >>');
+ images.forEach((jpeg,i)=>{
+  const page=3+i*3,image=page+1,content=page+2;
+  object(page,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /XObject << /PageImage '+image+' 0 R >> >> /Contents '+content+' 0 R >>');
+  object(image,'<< /Type /XObject /Subtype /Image /Width '+width+' /Height '+height+' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+jpeg.length+' >>',jpeg);
+  const commands=encoder.encode('q\n595.28 0 0 841.89 0 0 cm\n/PageImage Do\nQ\n');
+  object(content,'<< /Length '+commands.length+' >>',commands);
+ });
+ const xref=length,count=offsets.length;
+ append('xref\n0 '+count+'\n0000000000 65535 f \n');
+ for(let i=1;i<count;i++)append(String(offsets[i]).padStart(10,'0')+' 00000 n \n');
+ append('trailer\n<< /Size '+count+' /Root 1 0 R >>\nstartxref\n'+xref+'\n%%EOF\n');
+ return new Blob(parts,{type:'application/pdf'});
+}
+async function createActivityPDF(blocks){
+ if(document.fonts?.ready)await document.fonts.ready;
+ const width=794,height=1123,scale=2,margin=56,bottom=1055,images=[];
+ const canvas=document.createElement('canvas');canvas.width=width*scale;canvas.height=height*scale;
+ const ctx=canvas.getContext('2d');if(!ctx)throw new Error('Canvas unavailable');
+ const family='system-ui, -apple-system, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif';
+ const styles={title:[28,40,700,'#132947'],meta:[14,23,400,'#596b81'],heading:[19,30,700,'#2365dd'],label:[14,23,700,'#132947'],text:[15,25,400,'#263850']};
+ let y=0;
+ const begin=()=>{
+  ctx.setTransform(scale,0,0,scale,0,0);ctx.fillStyle='#fff';ctx.fillRect(0,0,width,height);
+  ctx.font='12px '+family;ctx.fillStyle='#69798d';ctx.textBaseline='top';ctx.fillText('바이브코딩 · 오늘의 활동 기록',margin,26);
+  ctx.fillStyle='#dce4ee';ctx.fillRect(margin,48,width-margin*2,1);y=70;
+ };
+ const finish=async()=>{
+  ctx.font='12px '+family;ctx.fillStyle='#69798d';ctx.textBaseline='top';ctx.textAlign='center';ctx.fillText(String(images.length+1),width/2,1082);ctx.textAlign='left';
+  const raw=atob(canvas.toDataURL('image/jpeg',0.94).split(',')[1]);images.push(Uint8Array.from(raw,c=>c.charCodeAt(0)));
+  await new Promise(resolve=>setTimeout(resolve,0));
+ };
+ const segmenter=typeof Intl.Segmenter==='function'?new Intl.Segmenter('ko',{granularity:'grapheme'}):null;
+ const wrap=(text)=>{
+  const lines=[];
+  for(const paragraph of text.replace(/\r\n?/g,'\n').replace(/\t/g,'    ').split('\n')){
+   let line='';const chars=segmenter?Array.from(segmenter.segment(paragraph),s=>s.segment):Array.from(paragraph);
+   for(const char of chars){if(line&&ctx.measureText(line+char).width>width-margin*2){lines.push(line);line=char;}else line+=char;}
+   lines.push(line);
+  }
+  return lines;
+ };
+ begin();
+ for(let blockIndex=0;blockIndex<blocks.length;blockIndex++){
+  const block=blocks[blockIndex];
+  const [size,lineHeight,weight,color]=styles[block.kind]||styles.text;
+  const setFont=()=>{ctx.font=weight+' '+size+'px '+family;ctx.fillStyle=color;ctx.textBaseline='top';};
+  setFont();const lines=wrap(block.text);
+  const blockHeight=index=>{const next=blocks[index];if(!next)return 0;const [s,h,w]=styles[next.kind]||styles.text;ctx.font=w+' '+s+'px '+family;return wrap(next.text).length*h;};
+  let keep=block.kind==='heading'?95:block.kind==='label'?Math.min(lines.length,3)*lineHeight+25:lineHeight;
+  if(block.kind==='label'&&blocks[blockIndex+1]?.kind==='text'){const nextHeight=blockHeight(blockIndex+1);if(nextHeight<=180)keep=lines.length*lineHeight+3+nextHeight;}
+  if(block.kind==='heading'&&blocks[blockIndex+1]?.kind==='label'&&blocks[blockIndex+2]?.kind==='text'){const answerHeight=blockHeight(blockIndex+2);if(answerHeight<=180)keep=Math.max(keep,lines.length*lineHeight+23+blockHeight(blockIndex+1)+answerHeight);}
+  if(y+keep>bottom){await finish();begin();}
+  if(block.kind==='heading'){y+=12;ctx.fillStyle='#dce4ee';ctx.fillRect(margin,y-7,width-margin*2,1);}
+  for(const line of lines){
+   if(y+lineHeight>bottom){await finish();begin();}
+   setFont();ctx.fillText(line,margin,y);y+=lineHeight;
+  }
+  y+=block.kind==='text'||block.kind==='meta'?14:block.kind==='heading'?8:3;
+ }
+ await finish();canvas.width=canvas.height=0;
+ return activityPDFBlob(images,width*scale,height*scale);
+}
+let activityPDFBusy=false;
+async function saveActivityPDF(){
+ if(activityPDFBusy)return;
+ save();const blocks=activityReportBlocks();
+ const filename=['오늘의_활동',clean(state.student.number),clean(state.student.name)].filter(Boolean).join('_').replace(/[\\/:*?"<>|]/g,'_')+'.pdf';
+ activityPDFBusy=true;
+ const buttons=$$('[data-action="finish"]');buttons.forEach(button=>{button.disabled=true;button.textContent='PDF 만드는 중…';});
+ toast('활동 내용을 저장하고 PDF를 만들고 있어요.');
+ let url='',link;
+ try{
+  const pdf=await createActivityPDF(blocks);url=URL.createObjectURL(pdf);
+  link=document.createElement('a');link.href=url;link.download=filename;link.hidden=true;document.body.appendChild(link);link.click();
+  toast(storageOK?'활동 내용을 저장하고 PDF 다운로드를 시작했어요.':'PDF 다운로드를 시작했어요. 이 브라우저에서는 자동 저장을 사용할 수 없어요.');
+ }catch(error){toast('PDF를 만들지 못했어요. 작성 내용은 유지돼요. 다시 눌러 주세요.');}
+ finally{
+  link?.remove();if(url)setTimeout(()=>URL.revokeObjectURL(url),60000);
+  activityPDFBusy=false;buttons.forEach(button=>{button.disabled=false;button.textContent='오늘의 활동 저장 · PDF 다운로드';});
+ }
+}
+
+
+function go(step){const next=Math.max(1,Math.min(STEPS.length,step));if(next===state.step)return;stopDemo();demoElapsed=0;state.step=next;state.furthest=Math.max(state.furthest,next);save();render(true);}
+function openDialog(id){const dialog=$('#'+id);if(!dialog.open)dialog.showModal();}
+function closeDialog(id){$('#'+id).close();if(id==='copy-dialog'&&copyReturnFocus?.isConnected)copyReturnFocus.focus();}
+async function copyText(text){
+ copyReturnFocus=document.activeElement;
+ try{if(!navigator.clipboard?.writeText)throw new Error('Clipboard unavailable');await navigator.clipboard.writeText(text);toast('복사했어요! 붙여넣어 보세요.');}
+ catch(error){$('#manual-copy').value=text;openDialog('copy-dialog');$('#manual-copy').focus();$('#manual-copy').select();$('#manual-copy').setSelectionRange(0,text.length);}
+}
+function handleInput(event){
+ const el=event.target,path=el.dataset.bind;if(!path||event.isComposing)return;
+ if((el.type==='checkbox'||el.type==='radio')&&event.type!=='change')return;
+ if(el.type!=='checkbox'&&el.type!=='radio'&&event.type==='change'&&el.tagName!=='SELECT')return;
+ if(el.type==='radio'&&!el.checked)return;
+ const value=el.type==='checkbox'?el.checked:el.value;
+ setPath(state,path,value);
+ if(path.startsWith('promptEdits.'))state.promptEdited[path.split('.')[1]]=true;
+ if(path==='reflectionLine')state.lineEdited=true;
+ if(path==='enjoy'&&!state.lineEdited){state.reflectionLine=`나는 오늘 ${value}가 가장 재미있었다.`;const line=$('[data-bind="reflectionLine"]');if(line)line.value=state.reflectionLine;}
+ save();updateDynamic();
+}
+document.addEventListener('input',handleInput);document.addEventListener('change',handleInput);
+ document.addEventListener('compositionend',event=>handleInput({target:event.target,type:'input'}));
+document.addEventListener('click',event=>{
+ const button=event.target.closest('button');if(!button)return;
+ if(button.dataset.go)go(Number(button.dataset.go));
+ if(button.dataset.demo)handleDemo(button.dataset.demo);
+ if(button.dataset.restorePrompt){const kind=button.dataset.restorePrompt;if(state.promptEdited[kind]&&!confirm('직접 편집한 내용을 지우고 현재 선택·답변으로 프롬프트를 다시 만들까요?'))return;state.promptEdited[kind]=false;state.promptEdits[kind]='';save();updateDynamic();toast('자동 생성 프롬프트로 되돌렸어요.');}
+ if(button.dataset.action==='next')go(state.step+1);
+ if(button.dataset.action==='prev')go(state.step-1);
+ if(button.dataset.action==='finish')saveActivityPDF();
+ if(button.dataset.copy)copyText(getPrompt(button.dataset.copy));
+ if(button.dataset.close)closeDialog(button.dataset.close);
+});
+$('#reset-top').addEventListener('click',()=>openDialog('reset-dialog'));
+$('#reset-confirm').addEventListener('click',()=>{stopDemo();demoElapsed=0;state=freshState();save();closeDialog('reset-dialog');render(true);toast('내 활동 내용을 초기화했어요. 교사 설정은 유지돼요.');});
+$('#manual-select').addEventListener('click',()=>{const el=$('#manual-copy');el.focus();el.select();el.setSelectionRange(0,el.value.length);});
+function shareURL(){const url=new URL(location.href);url.hash='';url.search='';for(const [param,key] of [['title','title'],['class','className'],['padlet','padlet'],['gemini','gemini']])url.searchParams.set(param,settings[key]);return url.href;}
+function populateSettings(source){$('#setting-title').value=source.title;$('#setting-class').value=source.className;$('#setting-padlet').value=source.padlet;$('#setting-gemini').value=source.gemini;$('#settings-error').hidden=true;}
+function openTeacher(){teacherMode=true;$('#teacher-trigger').hidden=false;populateSettings(settings);$('#share-url').value=shareURL();openDialog('teacher-dialog');}
+$('#teacher-trigger').addEventListener('click',openTeacher);
+$('#settings-default').addEventListener('click',()=>populateSettings(DEFAULT_SETTINGS));
+$('#settings-form').addEventListener('submit',event=>{
+ event.preventDefault();const padlet=clean($('#setting-padlet').value),gemini=clean($('#setting-gemini').value);
+ if((padlet&&!safeURL(padlet))||!safeURL(gemini)){$('#settings-error').textContent='외부 주소는 https://로 시작하는 올바른 URL을 입력해 주세요.';$('#settings-error').hidden=false;return;}
+ settings={title:clean($('#setting-title').value)||DEFAULT_SETTINGS.title,className:clean($('#setting-class').value),padlet:safeURL(padlet),gemini:safeURL(gemini)};
+ writeStored(SETTINGS_KEY,settings);updateSaveStatus();render();$('#settings-error').hidden=true;
+ /* 배포용 URL의 이전 설정이 새로고침 때 새 설정을 덮어쓰지 않게 갱신합니다. */
+ try{const url=new URL(shareURL());if(teacherMode)url.hash='teacher';history.replaceState(null,'',url.href);}catch(error){}
+ $('#share-url').value=shareURL();toast(storageOK?'교사 설정을 저장했어요.':'설정을 적용했지만 브라우저에 저장할 수 없어요.');
+});
+$('#share-copy').addEventListener('click',()=>{if(location.protocol==='file:')toast('이 주소는 현재 기기용이에요. 웹서버 배포 후 URL을 복사해 주세요.');copyText(shareURL());});
+window.addEventListener('hashchange',()=>{if(location.hash==='#teacher')openTeacher();});
+document.addEventListener('keydown',event=>{if(event.altKey&&event.shiftKey&&event.code==='KeyT'){event.preventDefault();openTeacher();}});
+/* 재실행 시 저장 상태를 점검하고, URL로 받은 교사 설정을 이 기기에 보관합니다. */
+writeStored(SETTINGS_KEY,settings);save();render();
+if(teacherMode)openTeacher();
+if(invalidURLSetting)toast('일부 설정 주소가 올바르지 않아 적용하지 않았어요.');
+
+</script>
+</body></html>
